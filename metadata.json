@@ -1,0 +1,6 @@
+{
+  "name": "무료배송 · 결제 금액 계산기 (B형)",
+  "description": "상품 정가, 할인 금액, 무료배송 기준을 입력해 결제 금액과 배송비 판정을 확인하는 단일 HTML 계산기",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
